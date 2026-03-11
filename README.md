@@ -31,6 +31,7 @@ A production-ready, agentic AI system that simulates two distinct retail roles: 
 
 ```bash
 git clone <repo-url>
+mkdir project
 cd project
 ```
 
@@ -55,9 +56,19 @@ MODEL_NAME=llama-3.3-70b-versatile
 uv sync
 ```
 
+** Initialize the project:**
+```bash
+uv init
+```
+
 **Using `pip`:**
 ```bash
 pip install -r requirements.txt
+```
+
+** install new dependencies:**
+```bash
+uv add <package-name>
 ```
 
 ### 4. Run the assistant
